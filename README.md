@@ -5,7 +5,7 @@ Personal portfolio website for SITE 1101 (Principles of Information Systems), bu
 Live site: https://gentlemerrel.github.io
 
 ## Pages
-- `index.html`: home page with profile photo, summary and a featured video
+- `index.html`: home page with profile photo and summary
 - `about.html`: background, activities, goals and a small constellation game
 - `projects.html`: Project 1, Project 2 (Hour of Code) and Project 3 (Robotics)
 
